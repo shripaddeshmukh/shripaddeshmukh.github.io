@@ -24,10 +24,11 @@ redirect_from:
 I am open to collaborate on ideas that apply non-convex optimization techniques to policy gradients.
 
 ## News
-<i> (Last updated: Oct 2026) </i>
+<i> (Last updated: Dec 2026) </i>
 <div style="max-height: 320px; overflow-y: auto; padding: 12px 18px 4px; border-left: 3px solid #b7a4dd; background: #f5f0fa; border-radius: 0 6px 6px 0;">
   <ul style="list-style-type: none; padding-left: 0;">
-    <li style="margin-bottom: 12px;">- <i> (Oct 2026) </i> My internship work at AWS AI Labs is out on ArXiv:  <a href="https://arxiv.org/abs/2610.27467">"Projected Distillation: On Learning to Solve Hard Problems from Close, Correct Targets"</a> </li>
+    <li style="margin-bottom: 12px;">- <i> (Dec 2026) </i> <a href="https://arxiv.org/abs/2610.27467">Projected Distillation</a>, the work with Amazon Kiro, is now accepted to ICLR 2027! </li>
+    <li style="margin-bottom: 12px;">- <i> (Oct 2026) </i> My internship work at Amazon Kiro is out on ArXiv:  <a href="https://arxiv.org/abs/2610.27467">"Projected Distillation: On Learning to Solve Hard Problems from Close, Correct Targets"</a> </li>
     <li style="margin-bottom: 12px;">- <i> (Oct 2026) </i> I was recognized as a <a href="/files/neurips26_top_reviewer_letter.pdf">Top Reviewer at NeurIPS 2026</a>! </li>
     <li style="margin-bottom: 12px;">- <i> (Oct 2026) </i> <a href="https://arxiv.org/abs/2610.09108">"Convex-Concave Reinforcement Learning"</a> is available publicly on ArXiv now. (This is probably my best work so far :) </li>
     <li style="margin-bottom: 12px;">- <i> (Sept 2026) </i> Two NeurIPS workshop acceptances: one on a new distillation technique and another on a study of Hinglish tokenizers. </li>
